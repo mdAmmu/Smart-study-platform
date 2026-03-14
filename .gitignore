@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build / output
+.next/
+out/
+dist/
+build/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs / debug
+npm-debug.log*
+*.log
+
+# SQLite database (Phase 1)
+*.db
+*.db-journal
+
+# Uploads (Phase 1 local storage)
+frontend/public/uploads/
+
+# Misc
+*.tsbuildinfo
